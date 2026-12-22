@@ -12,7 +12,7 @@ Software engineer from Indonesia (UTC+7). I spent 5+ years building Salesforce s
 |---|---|---|
 | [Webhook Relay](https://github.com/egahasbi/resilient-webhook-relay) · [demo](https://resilient-webhook-relay.ehrdev.my.id) | Delivers Salesforce and CRM events to other services without losing or duplicating them, even when the receiver is down | TypeScript, Express, React, PostgreSQL |
 | [Async Recon](https://github.com/egahasbi/async-recon-api) · [demo](https://async-recon.ehrdev.my.id) | Matches large batches of orders against payments and shows what does not add up | Python, FastAPI, PostgreSQL |
-| [AeroNav](https://github.com/egahasbi/aeronav) · [demo](https://aeronav.ehrdev.my.id) | Simulates a drone finding its way around obstacles without GPS | Python, C++17, React, ROS 2 |
+| [AeroNav](https://github.com/egahasbi/aeronav) · [demo](https://aeronav.ehrdev.my.id) | Simulates drone path planning around obstacles and position drift when GPS is lost | Python, C++17, React, ROS 2 |
 | [BookSpace](https://github.com/egahasbi/workspace-booking) · [demo](https://mindful-wolf-3xz8x3-dev-ed.trailblaze.my.site.com/workspacebooking/) | Public booking site for shared workspaces, with prices in three currencies | Salesforce, Apex, LWC |
 
 ## Tools I use
