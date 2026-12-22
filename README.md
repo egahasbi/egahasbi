@@ -15,8 +15,6 @@ Software engineer from Indonesia (UTC+7). I spent 5+ years building Salesforce s
 | [AeroNav](https://github.com/egahasbi/aeronav) · [demo](https://aeronav.ehrdev.my.id) | Simulates a drone finding its way around obstacles without GPS | Python, C++17, React, ROS 2 |
 | [BookSpace](https://github.com/egahasbi/workspace-booking) · [demo](https://mindful-wolf-3xz8x3-dev-ed.trailblaze.my.site.com/workspacebooking/) | Public booking site for shared workspaces, with prices in three currencies | Salesforce, Apex, LWC |
 
-**Working on now:** [First Steps](https://github.com/egahasbi/first-steps), a simulated two-legged robot that teaches itself to walk.
-
 ## Tools I use
 
 **Salesforce:** Apex, Lightning Web Components, Flow Builder, SOQL, REST API integration  
